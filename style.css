@@ -10,6 +10,11 @@ a:focus {
   text-decoration: underline;
 }
 
+a:visited {
+  color: #ffffff;
+  text-decoration: none;
+}
+
 .project-status {
             display: inline-flex;
             align-items: center;
