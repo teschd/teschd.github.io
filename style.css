@@ -5,12 +5,12 @@ img {
 }
 
 a:link,
-a:hover,
 a:focus {
   color: #ffffff;
   text-decoration: underline;
 }
 
+a:hover,
 a:active,
 a:visited {
   color: #ffffff;
