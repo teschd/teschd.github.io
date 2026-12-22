@@ -4,6 +4,7 @@ img {
   display: block;
 }
 
+a:link,
 a:hover,
 a:focus {
   color: #ffffff;
