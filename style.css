@@ -4,13 +4,10 @@ img {
   display: block;
 }
 
-a,
-a:link,
-a:visited,
 a:hover,
-a:active {
+a:focus {
   color: #ffffff;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .project-status {
