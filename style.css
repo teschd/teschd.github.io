@@ -4,11 +4,6 @@ img {
   display: block;
 }
 
-a:focus {
-  color: #ffffff;
-  text-decoration: underline;
-}
-
 a:link,
 a:hover,
 a:active,
