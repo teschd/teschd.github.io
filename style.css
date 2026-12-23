@@ -5,10 +5,14 @@ img {
 }
 
 a:link,
-a:hover,
 a:active,
 a:visited {
   color: #ffffff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #a8a8a8;
   text-decoration: none;
 }
 
